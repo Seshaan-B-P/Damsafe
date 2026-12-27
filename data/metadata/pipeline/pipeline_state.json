@@ -1,0 +1,418 @@
+{
+  "stages": {
+    "ingest_assess": {
+      "status": "WARNING",
+      "timestamp": "2026-12-26T06:42:06.824886+00:00",
+      "config_signature": "1d79d40d3406d21bbcde121f5cb27fbe3034658dee8a48461567ee5b8fe5a170",
+      "input_checksum": "9dc8a447d676ea7fffc576a9aed99a2a049772dac1bdf8ff0b45aaf68f763d3a",
+      "output_path": null,
+      "output_checksum": null,
+      "report": {
+        "stage": "ingest_assess",
+        "status": "WARNING",
+        "timestamp": "2026-12-26T06:42:06.824886+00:00",
+        "checks": [
+          {
+            "name": "geotiff_valid",
+            "status": "PASS",
+            "message": "Valid GeoTIFF (3600x3600).",
+            "details": {}
+          },
+          {
+            "name": "terrain_warning",
+            "status": "WARNING",
+            "message": "Vertical datum is unverified and not specified; no datum (e.g. EGM96) is assumed.",
+            "details": {}
+          },
+          {
+            "name": "terrain_warning",
+            "status": "WARNING",
+            "message": "NoData value is not defined in raster metadata; non-finite values (NaN/Inf) are still excluded from elevation statistics.",
+            "details": {}
+          },
+          {
+            "name": "terrain_warning",
+            "status": "WARNING",
+            "message": "Coarse DEM resolution (0.0002777777777777778 x 0.0002777777777777778 degree): does not provide reliable submerged riverbed bathymetry.",
+            "details": {}
+          },
+          {
+            "name": "source_checksum",
+            "status": "PASS",
+            "message": "source SHA-256 verified unchanged for cdnc43f.tif",
+            "details": {
+              "sha256": "9dc8a447d676ea7fffc576a9aed99a2a049772dac1bdf8ff0b45aaf68f763d3a"
+            }
+          }
+        ],
+        "input_files": [
+          "D:\\Projects\\Damsafe\\data\\raw\\dem\\bhuvan\\extracted\\C1_DEM_16B_2005-2014_v3_R-1_77E11N_c43f_84279f323001\\cdnc43f_v3r1\\cdnc43f.tif"
+        ],
+        "output_files": [],
+        "source_checksums": {
+          "D:\\Projects\\Damsafe\\data\\raw\\dem\\bhuvan\\extracted\\C1_DEM_16B_2005-2014_v3_R-1_77E11N_c43f_84279f323001\\cdnc43f_v3r1\\cdnc43f.tif": "9dc8a447d676ea7fffc576a9aed99a2a049772dac1bdf8ff0b45aaf68f763d3a"
+        },
+        "output_checksums": {},
+        "metadata": {
+          "crs": "EPSG:4326",
+          "nodata_value": null,
+          "vertical_datum_status": "unverified",
+          "elevation_min": 12.0,
+          "elevation_max": 1845.0,
+          "elevation_mean": 342.37286867283956,
+          "elevation_std": 302.32836433036687,
+          "valid_pixel_count": 12960000,
+          "total_pixel_count": 12960000
+        },
+        "reused_from_cache": false
+      }
+    },
+    "reproject": {
+      "status": "WARNING",
+      "timestamp": "2026-12-26T06:42:07.549920+00:00",
+      "config_signature": "1ed4b81ed5e6d1ef53fcd83ff5fdbb9b275e4baec79bd03c4eb2116b61c1fe55",
+      "input_checksum": "9dc8a447d676ea7fffc576a9aed99a2a049772dac1bdf8ff0b45aaf68f763d3a",
+      "output_path": "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_reproject_1ed4b81ed5e6.tif",
+      "output_checksum": "4ff3cb1d409ee79bd9cb8e6bd9e161838caa5bcf41bddeca4c125e5ae8b30568",
+      "report": {
+        "stage": "reproject",
+        "status": "WARNING",
+        "timestamp": "2026-12-26T06:42:07.549920+00:00",
+        "checks": [
+          {
+            "name": "input_checksum",
+            "status": "PASS",
+            "message": "input SHA-256 verified unchanged for cdnc43f.tif",
+            "details": {
+              "sha256": "9dc8a447d676ea7fffc576a9aed99a2a049772dac1bdf8ff0b45aaf68f763d3a"
+            }
+          },
+          {
+            "name": "output_readable",
+            "status": "PASS",
+            "message": "Output GeoTIFF reopened successfully (3606x3656, 1 band(s)).",
+            "details": {}
+          },
+          {
+            "name": "raster_dimensions",
+            "status": "PASS",
+            "message": "Valid dimensions: 3606x3656 (1 band(s)).",
+            "details": {}
+          },
+          {
+            "name": "affine_transform",
+            "status": "PASS",
+            "message": "Affine transform has non-zero pixel scale.",
+            "details": {}
+          },
+          {
+            "name": "raster_bounds",
+            "status": "PASS",
+            "message": "Raster bounds are properly ordered.",
+            "details": {}
+          },
+          {
+            "name": "output_crs",
+            "status": "PASS",
+            "message": "Output CRS matches expected EPSG:32643.",
+            "details": {
+              "crs": "EPSG:32643"
+            }
+          },
+          {
+            "name": "nodata_metadata",
+            "status": "WARNING",
+            "message": "Output raster has no NoData value defined.",
+            "details": {}
+          },
+          {
+            "name": "valid_pixels",
+            "status": "PASS",
+            "message": "Output contains 13183536 / 13183536 valid pixels.",
+            "details": {}
+          }
+        ],
+        "input_files": [
+          "D:\\Projects\\Damsafe\\data\\raw\\dem\\bhuvan\\extracted\\C1_DEM_16B_2005-2014_v3_R-1_77E11N_c43f_84279f323001\\cdnc43f_v3r1\\cdnc43f.tif"
+        ],
+        "output_files": [
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_reproject_1ed4b81ed5e6.tif"
+        ],
+        "source_checksums": {
+          "D:\\Projects\\Damsafe\\data\\raw\\dem\\bhuvan\\extracted\\C1_DEM_16B_2005-2014_v3_R-1_77E11N_c43f_84279f323001\\cdnc43f_v3r1\\cdnc43f.tif": "9dc8a447d676ea7fffc576a9aed99a2a049772dac1bdf8ff0b45aaf68f763d3a"
+        },
+        "output_checksums": {
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_reproject_1ed4b81ed5e6.tif": "4ff3cb1d409ee79bd9cb8e6bd9e161838caa5bcf41bddeca4c125e5ae8b30568"
+        },
+        "metadata": {
+          "sha256_checksum": "4ff3cb1d409ee79bd9cb8e6bd9e161838caa5bcf41bddeca4c125e5ae8b30568",
+          "file_size_bytes": 27102960,
+          "width": 3606,
+          "height": 3656,
+          "band_count": 1,
+          "crs": "EPSG:32643",
+          "transform": [
+            30.533122716292308,
+            0.0,
+            717743.6153324004,
+            0.0,
+            -30.533122716292308,
+            1328348.3959456948
+          ],
+          "bounds": {
+            "minx": 717743.6153324004,
+            "miny": 1216719.2992949302,
+            "maxx": 827846.0558473505,
+            "maxy": 1328348.3959456948
+          },
+          "pixel_resolution_x": 30.533122716292308,
+          "pixel_resolution_y": 30.533122716292308,
+          "nodata_value": null,
+          "elevation_statistics": {
+            "min": 0.0,
+            "max": 1840.0,
+            "mean": 336.32062103824046,
+            "std": 302.8637794652414,
+            "count": 13183536,
+            "nodata_count": 0,
+            "total_pixels": 13183536,
+            "valid_fraction": 1.0
+          }
+        },
+        "reused_from_cache": false
+      }
+    },
+    "clip": {
+      "status": "WARNING",
+      "timestamp": "2026-12-26T06:42:07.652983+00:00",
+      "config_signature": "6baef9ed6aa7b239edb9eadd82928d1659bf43aebb2efaeacb07cfb08d3ed573",
+      "input_checksum": "4ff3cb1d409ee79bd9cb8e6bd9e161838caa5bcf41bddeca4c125e5ae8b30568",
+      "output_path": "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_clip_6baef9ed6aa7.tif",
+      "output_checksum": "696ab1c6afc6e186d2ab449473e19d9b41566f8fe2781d8c3add2b374ce73077",
+      "report": {
+        "stage": "clip",
+        "status": "WARNING",
+        "timestamp": "2026-12-26T06:42:07.652983+00:00",
+        "checks": [
+          {
+            "name": "input_checksum",
+            "status": "PASS",
+            "message": "input SHA-256 verified unchanged for cdnc43f_reproject_1ed4b81ed5e6.tif",
+            "details": {
+              "sha256": "4ff3cb1d409ee79bd9cb8e6bd9e161838caa5bcf41bddeca4c125e5ae8b30568"
+            }
+          },
+          {
+            "name": "output_readable",
+            "status": "PASS",
+            "message": "Output GeoTIFF reopened successfully (900x734, 1 band(s)).",
+            "details": {}
+          },
+          {
+            "name": "raster_dimensions",
+            "status": "PASS",
+            "message": "Valid dimensions: 900x734 (1 band(s)).",
+            "details": {}
+          },
+          {
+            "name": "affine_transform",
+            "status": "PASS",
+            "message": "Affine transform has non-zero pixel scale.",
+            "details": {}
+          },
+          {
+            "name": "raster_bounds",
+            "status": "PASS",
+            "message": "Raster bounds are properly ordered.",
+            "details": {}
+          },
+          {
+            "name": "output_crs",
+            "status": "PASS",
+            "message": "Output CRS present: EPSG:32643",
+            "details": {}
+          },
+          {
+            "name": "nodata_metadata",
+            "status": "WARNING",
+            "message": "Output raster has no NoData value defined.",
+            "details": {}
+          },
+          {
+            "name": "valid_pixels",
+            "status": "PASS",
+            "message": "Output contains 660600 / 660600 valid pixels.",
+            "details": {}
+          }
+        ],
+        "input_files": [
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_reproject_1ed4b81ed5e6.tif"
+        ],
+        "output_files": [
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_clip_6baef9ed6aa7.tif"
+        ],
+        "source_checksums": {
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_reproject_1ed4b81ed5e6.tif": "4ff3cb1d409ee79bd9cb8e6bd9e161838caa5bcf41bddeca4c125e5ae8b30568"
+        },
+        "output_checksums": {
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_clip_6baef9ed6aa7.tif": "696ab1c6afc6e186d2ab449473e19d9b41566f8fe2781d8c3add2b374ce73077"
+        },
+        "metadata": {
+          "sha256_checksum": "696ab1c6afc6e186d2ab449473e19d9b41566f8fe2781d8c3add2b374ce73077",
+          "file_size_bytes": 1476012,
+          "width": 900,
+          "height": 734,
+          "band_count": 1,
+          "crs": "EPSG:32643",
+          "transform": [
+            30.533122716292308,
+            0.0,
+            794106.9552458475,
+            0.0,
+            -30.533122716292308,
+            1317203.806154248
+          ],
+          "bounds": {
+            "minx": 794106.9552458475,
+            "miny": 1294792.4940804895,
+            "maxx": 821586.7656905105,
+            "maxy": 1317203.806154248
+          },
+          "pixel_resolution_x": 30.533122716292308,
+          "pixel_resolution_y": 30.533122716292308,
+          "nodata_value": null,
+          "elevation_statistics": {
+            "min": 88.0,
+            "max": 1225.0,
+            "mean": 243.62938389343023,
+            "std": 135.49683908528272,
+            "count": 660600,
+            "nodata_count": 0,
+            "total_pixels": 660600,
+            "valid_fraction": 1.0
+          }
+        },
+        "reused_from_cache": false
+      }
+    },
+    "resample": {
+      "status": "WARNING",
+      "timestamp": "2026-12-26T06:42:07.714468+00:00",
+      "config_signature": "afaee14f65a9cb35a8389232a07ceeb70879632875b459531608ca7b271adb0c",
+      "input_checksum": "696ab1c6afc6e186d2ab449473e19d9b41566f8fe2781d8c3add2b374ce73077",
+      "output_path": "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_resample_afaee14f65a9.tif",
+      "output_checksum": "63dc8b03df14124949d82e4fe729c9d66764977c90b25e089fbf3e77de7d4a49",
+      "report": {
+        "stage": "resample",
+        "status": "WARNING",
+        "timestamp": "2026-12-26T06:42:07.714468+00:00",
+        "checks": [
+          {
+            "name": "input_checksum",
+            "status": "PASS",
+            "message": "input SHA-256 verified unchanged for cdnc43f_clip_6baef9ed6aa7.tif",
+            "details": {
+              "sha256": "696ab1c6afc6e186d2ab449473e19d9b41566f8fe2781d8c3add2b374ce73077"
+            }
+          },
+          {
+            "name": "output_readable",
+            "status": "PASS",
+            "message": "Output GeoTIFF reopened successfully (916x748, 1 band(s)).",
+            "details": {}
+          },
+          {
+            "name": "raster_dimensions",
+            "status": "PASS",
+            "message": "Valid dimensions: 916x748 (1 band(s)).",
+            "details": {}
+          },
+          {
+            "name": "affine_transform",
+            "status": "PASS",
+            "message": "Affine transform has non-zero pixel scale.",
+            "details": {}
+          },
+          {
+            "name": "raster_bounds",
+            "status": "PASS",
+            "message": "Raster bounds are properly ordered.",
+            "details": {}
+          },
+          {
+            "name": "output_crs",
+            "status": "PASS",
+            "message": "Output CRS present: EPSG:32643",
+            "details": {}
+          },
+          {
+            "name": "output_resolution",
+            "status": "PASS",
+            "message": "Output resolution (30.0, 30.0) matches target (30.0, 30.0).",
+            "details": {}
+          },
+          {
+            "name": "nodata_metadata",
+            "status": "WARNING",
+            "message": "Output raster has no NoData value defined.",
+            "details": {}
+          },
+          {
+            "name": "valid_pixels",
+            "status": "PASS",
+            "message": "Output contains 685168 / 685168 valid pixels.",
+            "details": {}
+          }
+        ],
+        "input_files": [
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_clip_6baef9ed6aa7.tif"
+        ],
+        "output_files": [
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_resample_afaee14f65a9.tif"
+        ],
+        "source_checksums": {
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_clip_6baef9ed6aa7.tif": "696ab1c6afc6e186d2ab449473e19d9b41566f8fe2781d8c3add2b374ce73077"
+        },
+        "output_checksums": {
+          "D:\\Projects\\Damsafe\\data\\processed\\cdnc43f_resample_afaee14f65a9.tif": "63dc8b03df14124949d82e4fe729c9d66764977c90b25e089fbf3e77de7d4a49"
+        },
+        "metadata": {
+          "sha256_checksum": "63dc8b03df14124949d82e4fe729c9d66764977c90b25e089fbf3e77de7d4a49",
+          "file_size_bytes": 1476012,
+          "width": 916,
+          "height": 748,
+          "band_count": 1,
+          "crs": "EPSG:32643",
+          "transform": [
+            30.0,
+            0.0,
+            794106.9552458475,
+            0.0,
+            -30.0,
+            1317203.806154248
+          ],
+          "bounds": {
+            "minx": 794106.9552458475,
+            "miny": 1294763.806154248,
+            "maxx": 821586.9552458475,
+            "maxy": 1317203.806154248
+          },
+          "pixel_resolution_x": 30.0,
+          "pixel_resolution_y": 30.0,
+          "nodata_value": null,
+          "elevation_statistics": {
+            "min": 0.0,
+            "max": 1224.0,
+            "mean": 243.29794882422993,
+            "std": 135.65734593895053,
+            "count": 685168,
+            "nodata_count": 0,
+            "total_pixels": 685168,
+            "valid_fraction": 1.0
+          }
+        },
+        "reused_from_cache": false
+      }
+    }
+  }
+}

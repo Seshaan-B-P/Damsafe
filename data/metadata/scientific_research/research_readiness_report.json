@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-26T12:16:15.410291+00:00",
+  "assessed_at": "2026-12-26T12:16:15.391660+00:00",
+  "simulation_ready": false,
+  "gate3_status": "blocked_missing_evidence",
+  "governance_note": "Datasets downloaded or discovered do NOT automatically make DamSafe simulation-ready. Gate 3 requires verified bathymetry, compatible vertical datum, justified breach parameters, and real validation observations.",
+  "available_data_categories": [],
+  "sufficient_evidence_categories": [],
+  "partial_evidence_categories": {
+    "dem_dtm": {
+      "category": "dem_dtm",
+      "evidence_state": "partial",
+      "record_ids": [
+        "bhuvan_local_683e2a1467cd",
+        "bhuvan_local_9dc8a447d676"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "remotely_sensed"
+      ],
+      "temporal_validity": "not_applicable",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Remotely sensed surface model (e.g. CartoDEM DSM) is NOT bare-earth DTM or submerged bathymetry.",
+        "Vertical datum is unverified in raster metadata."
+      ],
+      "remaining_requirements": [
+        "Verify authoritative vertical datum metadata.",
+        "Confirm bare-earth DTM suitability and supplement with surveyed riverbed bathymetry."
+      ]
+    },
+    "reservoir_elevation_storage": {
+      "category": "reservoir_elevation_storage",
+      "evidence_state": "partial",
+      "record_ids": [
+        "mettur_res_2f1c2b9423fc"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "directly_observed"
+      ],
+      "temporal_validity": "retrieval_date_only_undated",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Only a single level-storage pair (plus full depth/capacity) is available; NOT a complete elevation-storage curve."
+      ],
+      "remaining_requirements": [
+        "Acquire authoritative Mettur/Stanley Reservoir elevation-area-capacity curve from CWC/TNWRD."
+      ]
+    },
+    "historical_reservoir_levels": {
+      "category": "historical_reservoir_levels",
+      "evidence_state": "partial",
+      "record_ids": [
+        "mettur_res_2f1c2b9423fc"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "directly_observed"
+      ],
+      "temporal_validity": "retrieval_date_only_undated",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Only a single reservoir snapshot exists (undated snapshots must NOT count as historical time-series points)."
+      ],
+      "remaining_requirements": [
+        "Acquire multi-date, officially dated historical Mettur reservoir water-level time series."
+      ]
+    },
+    "inflow_outflow": {
+      "category": "inflow_outflow",
+      "evidence_state": "partial",
+      "record_ids": [
+        "mettur_res_2f1c2b9423fc"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "directly_observed"
+      ],
+      "temporal_validity": "retrieval_date_only_undated",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Single inflow/outflow snapshot is NOT a historical hydrograph or downstream Cauvery gauge discharge."
+      ],
+      "remaining_requirements": [
+        "Acquire dated inflow/outflow hydrographs covering relevant flood events."
+      ]
+    },
+    "scientific_publication": {
+      "category": "scientific_publication",
+      "evidence_state": "partial",
+      "record_ids": [
+        "lit_oa_013fb05c46f0",
+        "lit_oa_15c9352f0125",
+        "lit_oa_7e1ffcb80e6b",
+        "lit_oa_a7b57a01cf70"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "published_secondary"
+      ],
+      "temporal_validity": "not_applicable",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Secondary literature supports methodology/context only; does not replace empirical hydraulic inputs."
+      ],
+      "remaining_requirements": [
+        "Verify DOI, basin relevance, and empirical provenance before citing as site evidence."
+      ]
+    }
+  },
+  "missing_data_categories": [
+    "channel_geometry",
+    "dam_engineering_breach",
+    "flood_observations",
+    "gauge_discharge",
+    "land_cover_roughness",
+    "rainfall_catchment",
+    "river_bathymetry",
+    "river_cross_sections"
+  ],
+  "category_evidence": {
+    "dem_dtm": {
+      "category": "dem_dtm",
+      "evidence_state": "partial",
+      "record_ids": [
+        "bhuvan_local_683e2a1467cd",
+        "bhuvan_local_9dc8a447d676"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "remotely_sensed"
+      ],
+      "temporal_validity": "not_applicable",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Remotely sensed surface model (e.g. CartoDEM DSM) is NOT bare-earth DTM or submerged bathymetry.",
+        "Vertical datum is unverified in raster metadata."
+      ],
+      "remaining_requirements": [
+        "Verify authoritative vertical datum metadata.",
+        "Confirm bare-earth DTM suitability and supplement with surveyed riverbed bathymetry."
+      ]
+    },
+    "river_bathymetry": {
+      "category": "river_bathymetry",
+      "evidence_state": "missing",
+      "record_ids": [
+        "bathy_3a969e2ea85e"
+      ],
+      "local_file_available": false,
+      "provenance": [
+        "unverified_reference"
+      ],
+      "temporal_validity": "missing",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Only remote/portal/catalogue references exist locally; no verified file acquired."
+      ],
+      "remaining_requirements": [
+        "Acquire verified local dataset for 'river_bathymetry'."
+      ]
+    },
+    "river_cross_sections": {
+      "category": "river_cross_sections",
+      "evidence_state": "missing",
+      "record_ids": [
+        "xs_858cb1a9427c"
+      ],
+      "local_file_available": false,
+      "provenance": [
+        "unverified_reference"
+      ],
+      "temporal_validity": "missing",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Only remote/portal/catalogue references exist locally; no verified file acquired."
+      ],
+      "remaining_requirements": [
+        "Acquire verified local dataset for 'river_cross_sections'."
+      ]
+    },
+    "channel_geometry": {
+      "category": "channel_geometry",
+      "evidence_state": "missing",
+      "record_ids": [],
+      "local_file_available": false,
+      "provenance": [],
+      "temporal_validity": "missing",
+      "spatial_relevance": "unknown",
+      "known_limitations": [],
+      "remaining_requirements": [
+        "Acquire verified local dataset for 'channel_geometry'."
+      ]
+    },
+    "reservoir_elevation_storage": {
+      "category": "reservoir_elevation_storage",
+      "evidence_state": "partial",
+      "record_ids": [
+        "mettur_res_2f1c2b9423fc"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "directly_observed"
+      ],
+      "temporal_validity": "retrieval_date_only_undated",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Only a single level-storage pair (plus full depth/capacity) is available; NOT a complete elevation-storage curve."
+      ],
+      "remaining_requirements": [
+        "Acquire authoritative Mettur/Stanley Reservoir elevation-area-capacity curve from CWC/TNWRD."
+      ]
+    },
+    "historical_reservoir_levels": {
+      "category": "historical_reservoir_levels",
+      "evidence_state": "partial",
+      "record_ids": [
+        "mettur_res_2f1c2b9423fc"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "directly_observed"
+      ],
+      "temporal_validity": "retrieval_date_only_undated",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Only a single reservoir snapshot exists (undated snapshots must NOT count as historical time-series points)."
+      ],
+      "remaining_requirements": [
+        "Acquire multi-date, officially dated historical Mettur reservoir water-level time series."
+      ]
+    },
+    "inflow_outflow": {
+      "category": "inflow_outflow",
+      "evidence_state": "partial",
+      "record_ids": [
+        "mettur_res_2f1c2b9423fc"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "directly_observed"
+      ],
+      "temporal_validity": "retrieval_date_only_undated",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Single inflow/outflow snapshot is NOT a historical hydrograph or downstream Cauvery gauge discharge."
+      ],
+      "remaining_requirements": [
+        "Acquire dated inflow/outflow hydrographs covering relevant flood events."
+      ]
+    },
+    "gauge_discharge": {
+      "category": "gauge_discharge",
+      "evidence_state": "missing",
+      "record_ids": [],
+      "local_file_available": false,
+      "provenance": [],
+      "temporal_validity": "missing",
+      "spatial_relevance": "unknown",
+      "known_limitations": [],
+      "remaining_requirements": [
+        "Acquire verified local dataset for 'gauge_discharge'."
+      ]
+    },
+    "rainfall_catchment": {
+      "category": "rainfall_catchment",
+      "evidence_state": "missing",
+      "record_ids": [],
+      "local_file_available": false,
+      "provenance": [],
+      "temporal_validity": "missing",
+      "spatial_relevance": "unknown",
+      "known_limitations": [],
+      "remaining_requirements": [
+        "Acquire verified local dataset for 'rainfall_catchment'."
+      ]
+    },
+    "land_cover_roughness": {
+      "category": "land_cover_roughness",
+      "evidence_state": "missing",
+      "record_ids": [],
+      "local_file_available": false,
+      "provenance": [],
+      "temporal_validity": "missing",
+      "spatial_relevance": "unknown",
+      "known_limitations": [],
+      "remaining_requirements": [
+        "Acquire verified local dataset for 'land_cover_roughness'."
+      ]
+    },
+    "dam_engineering_breach": {
+      "category": "dam_engineering_breach",
+      "evidence_state": "missing",
+      "record_ids": [],
+      "local_file_available": false,
+      "provenance": [],
+      "temporal_validity": "missing",
+      "spatial_relevance": "unknown",
+      "known_limitations": [],
+      "remaining_requirements": [
+        "Acquire verified local dataset for 'dam_engineering_breach'."
+      ]
+    },
+    "flood_observations": {
+      "category": "flood_observations",
+      "evidence_state": "missing",
+      "record_ids": [],
+      "local_file_available": false,
+      "provenance": [],
+      "temporal_validity": "missing",
+      "spatial_relevance": "unknown",
+      "known_limitations": [],
+      "remaining_requirements": [
+        "Acquire verified local dataset for 'flood_observations'."
+      ]
+    },
+    "scientific_publication": {
+      "category": "scientific_publication",
+      "evidence_state": "partial",
+      "record_ids": [
+        "lit_oa_013fb05c46f0",
+        "lit_oa_15c9352f0125",
+        "lit_oa_7e1ffcb80e6b",
+        "lit_oa_a7b57a01cf70"
+      ],
+      "local_file_available": true,
+      "provenance": [
+        "published_secondary"
+      ],
+      "temporal_validity": "not_applicable",
+      "spatial_relevance": "local_basin",
+      "known_limitations": [
+        "Secondary literature supports methodology/context only; does not replace empirical hydraulic inputs."
+      ],
+      "remaining_requirements": [
+        "Verify DOI, basin relevance, and empirical provenance before citing as site evidence."
+      ]
+    }
+  },
+  "discovered_record_count": 10,
+  "acquired_file_count": 4,
+  "data_quality_summary": {
+    "total": 10,
+    "pass": 4,
+    "warning": 6,
+    "fail": 0
+  },
+  "spatial_coverage_gaps": [
+    "No surveyed submerged channel bathymetry or cross-sections for downstream Cauvery reach."
+  ],
+  "temporal_coverage_gaps": [
+    "Missing multi-year historical Mettur reservoir water-level time series.",
+    "Missing historical inflow/outflow hydrographs for boundary conditions.",
+    "Missing catchment rainfall time series for flood-routing context."
+  ],
+  "vertical_datum_compatibility": {
+    "status": "unverified",
+    "observed_datums": [],
+    "unverified_elevation_records": 4
+  },
+  "hydrodynamic_model_input_readiness": {
+    "dualsphysics_ready": false,
+    "delft3d_fm_ready": false,
+    "blockers": [
+      "Surveyed bathymetry / cross-sections missing or unverified",
+      "Vertical datum consistency unverified across datasets",
+      "Breach parameters not officially verified"
+    ]
+  },
+  "calibration_and_validation_readiness": {
+    "ready": false,
+    "has_observed_flood_extents": false,
+    "has_gauge_discharge_series": false,
+    "note": "No independent observed Mettur flood high-water marks or verified gauge calibration series acquired yet."
+  },
+  "unresolved_gap_count": 11,
+  "critical_gap_count": 5
+}

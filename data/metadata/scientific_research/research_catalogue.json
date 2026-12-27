@@ -1,0 +1,920 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-26T12:16:15.420103+00:00",
+  "study_area_name": "Mettur Dam - Cauvery River, Tamil Nadu, India",
+  "river_basin": "Cauvery",
+  "bbox_epsg4326": {
+    "west": 77.7,
+    "south": 11.7,
+    "east": 77.95,
+    "north": 11.9
+  },
+  "record_count": 10,
+  "records": [
+    {
+      "record_id": "bathy_3a969e2ea85e",
+      "source_id": "cauvery_bathymetry",
+      "title": "Cauvery Downstream Bathymetry Surveys (No Public Bathymetry Survey Acquired)",
+      "data_category": "river_bathymetry",
+      "provenance_class": "unverified_reference",
+      "publisher": "Tamil Nadu WRD / CWC / India-WRIS",
+      "source_url": "https://www.wrd.tn.gov.in/",
+      "download_url": null,
+      "publication_date": null,
+      "discovery_date": "2026-12-26T12:16:11.540505+00:00",
+      "licence": "unverified (verify licence per official survey report)",
+      "usage_restrictions": "Submerged riverbed bathymetry only. Spaceborne DEMs (CartoDEM/SRTM) must NOT be substituted as bathymetry.",
+      "access_status": "manual_approval",
+      "blocker_reason": "https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>; https://cwc.gov.in/: no structured submerged bathymetry dataset exposed; https://indiawris.gov.in/wris/: <urlopen error timed out>",
+      "file_format": null,
+      "spatial_coverage": null,
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": null,
+      "vertical_datum": null,
+      "resolution": null,
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "portal_reference",
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": false,
+      "is_locally_available": false,
+      "measurement_validation_status": "unverified_portal_only",
+      "raw_metadata": {
+        "candidate_urls": [
+          "https://www.wrd.tn.gov.in/",
+          "https://cwc.gov.in/",
+          "https://indiawris.gov.in/wris/"
+        ],
+        "has_submerged_bed_measurements": false
+      }
+    },
+    {
+      "record_id": "xs_858cb1a9427c",
+      "source_id": "cauvery_cross_sections",
+      "title": "Cauvery Downstream Cross-Section Surveys (No Public Cross-Section Survey Acquired)",
+      "data_category": "river_cross_sections",
+      "provenance_class": "unverified_reference",
+      "publisher": "Tamil Nadu WRD / CWC",
+      "source_url": "https://www.wrd.tn.gov.in/",
+      "download_url": null,
+      "publication_date": null,
+      "discovery_date": "2026-12-26T12:16:15.116424+00:00",
+      "licence": "unverified (verify licence per official survey report)",
+      "usage_restrictions": "Surveyed channel profiles only. Synthetic or interpolated profiles must NEVER be labelled surveyed.",
+      "access_status": "manual_approval",
+      "blocker_reason": "https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>; https://cwc.gov.in/: no structured cross-section survey dataset exposed",
+      "file_format": null,
+      "spatial_coverage": null,
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": null,
+      "vertical_datum": null,
+      "resolution": null,
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "portal_reference",
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": false,
+      "is_locally_available": false,
+      "measurement_validation_status": "unverified_portal_only",
+      "raw_metadata": {
+        "candidate_urls": [
+          "https://www.wrd.tn.gov.in/",
+          "https://cwc.gov.in/"
+        ],
+        "has_surveyed_profiles": false
+      }
+    },
+    {
+      "record_id": "mettur_eac_49ef8183c7ab",
+      "source_id": "mettur_eac",
+      "title": "Mettur (Stanley Reservoir) Elevation-Area-Capacity Sources — Mettur E-A-C Table (Not Directly Accessible)",
+      "data_category": "reservoir_elevation_storage",
+      "provenance_class": "estimated",
+      "publisher": "CWC / India-WRIS / Tamil Nadu WRD",
+      "source_url": "https://www.wrd.tn.gov.in/",
+      "download_url": null,
+      "publication_date": null,
+      "discovery_date": "2026-12-26T12:05:27.552925+00:00",
+      "licence": "GODL-India / Official Government Publication (verify per report)",
+      "usage_restrictions": "Probes official CWC, India-WRIS, and Tamil Nadu WRD URLs for structured Mettur/Stanley Reservoir E-A-C tables. Refuses to construct curves from single snapshots or FRL/capacity pairs alone.",
+      "access_status": "unreachable",
+      "blocker_reason": "https://cwc.gov.in/: No static HTML tables found.; https://indiawris.gov.in/wris/: <urlopen error timed out>; https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>",
+      "file_format": null,
+      "spatial_coverage": null,
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": null,
+      "vertical_datum": null,
+      "resolution": null,
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "portal_reference",
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": false,
+      "is_locally_available": false,
+      "measurement_validation_status": "unverified_portal_only",
+      "raw_metadata": {
+        "candidate_urls": [
+          "https://cwc.gov.in/",
+          "https://indiawris.gov.in/wris/",
+          "https://www.wrd.tn.gov.in/"
+        ],
+        "gap_note": "No authoritative multi-point E-A-C table acquired. Refusing to construct a curve from the single Mettur snapshot or FRL/full-capacity figures alone."
+      }
+    },
+    {
+      "record_id": "bhuvan_local_683e2a1467cd",
+      "source_id": "nrsc_bhuvan",
+      "title": "Bhuvan CartoDEM - cdnc43f_dem_srtm",
+      "data_category": "dem_dtm",
+      "provenance_class": "remotely_sensed",
+      "publisher": "NRSC Bhuvan (Project / CartoDEM Version-3 R1)",
+      "source_url": "https://bhuvan-app3.nrsc.gov.in/data/download/",
+      "download_url": null,
+      "publication_date": "2026-12-25",
+      "discovery_date": "2026-12-26T10:28:20.429443+00:00",
+      "licence": "NRSC Bhuvan Open Data (registration & attribution required)",
+      "usage_restrictions": "Already acquired locally; raw file preserved. Land-surface DSM — NOT bare-earth DTM or riverbed bathymetry.",
+      "access_status": "local_existing",
+      "blocker_reason": null,
+      "file_format": ".tif",
+      "spatial_coverage": {
+        "minx": 76.99986111111112,
+        "miny": 11.00013888888889,
+        "maxx": 77.99986111111112,
+        "maxy": 12.00013888888889
+      },
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": "EPSG:4326",
+      "vertical_datum": null,
+      "resolution": "32.0 m",
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "dataset",
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "not_applicable",
+      "raw_metadata": {
+        "dataset_id": "62b51e78-5336-4f4f-a706-b334585be4e9",
+        "sha256_checksum": "683e2a1467cd546907d1592909d63235275e9724bdd860d11a270283dbe21afb",
+        "original_filename": "cdnc43f_dem_srtm.tif",
+        "local_file_path": "D:\\Projects\\Damsafe\\data\\raw\\dem\\bhuvan\\extracted\\C1_DEM_16B_2005-2014_v3_R-1_77E11N_c43f_84279f323001\\cdnc43f_v3r1\\cdnc43f_dem_srtm.tif",
+        "recovered_from": "dataset_registry"
+      }
+    },
+    {
+      "record_id": "bhuvan_local_9dc8a447d676",
+      "source_id": "nrsc_bhuvan",
+      "title": "Bhuvan CartoDEM - cdnc43f",
+      "data_category": "dem_dtm",
+      "provenance_class": "remotely_sensed",
+      "publisher": "NRSC Bhuvan (Project / CartoDEM Version-3 R1)",
+      "source_url": "https://bhuvan-app3.nrsc.gov.in/data/download/",
+      "download_url": null,
+      "publication_date": "2026-12-25",
+      "discovery_date": "2026-12-26T10:28:20.373380+00:00",
+      "licence": "NRSC Bhuvan Open Data (registration & attribution required)",
+      "usage_restrictions": "Already acquired locally; raw file preserved. Land-surface DSM — NOT bare-earth DTM or riverbed bathymetry.",
+      "access_status": "local_existing",
+      "blocker_reason": null,
+      "file_format": ".tif",
+      "spatial_coverage": {
+        "minx": 76.99986111111112,
+        "miny": 11.00013888888889,
+        "maxx": 77.99986111111112,
+        "maxy": 12.00013888888889
+      },
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": "EPSG:4326",
+      "vertical_datum": null,
+      "resolution": "32.0 m",
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "dataset",
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "not_applicable",
+      "raw_metadata": {
+        "dataset_id": "519208f2-ad5c-4df5-ae82-a86e3964d792",
+        "sha256_checksum": "9dc8a447d676ea7fffc576a9aed99a2a049772dac1bdf8ff0b45aaf68f763d3a",
+        "original_filename": "cdnc43f.tif",
+        "local_file_path": "D:\\Projects\\Damsafe\\data\\raw\\dem\\bhuvan\\extracted\\C1_DEM_16B_2005-2014_v3_R-1_77E11N_c43f_84279f323001\\cdnc43f_v3r1\\cdnc43f.tif",
+        "recovered_from": "dataset_registry"
+      }
+    },
+    {
+      "record_id": "lit_oa_013fb05c46f0",
+      "source_id": "scientific_literature",
+      "title": "Recovered local artifact (lit_oa_013fb05c46f0.pdf)",
+      "data_category": "scientific_publication",
+      "provenance_class": "published_secondary",
+      "publisher": "Sustainability",
+      "source_url": "https://www.mdpi.com/2071-1050/13/11/6129/pdf?version=1622542935",
+      "download_url": null,
+      "publication_date": "2021-05-29",
+      "discovery_date": "2026-12-26T10:28:20.660475+00:00",
+      "licence": "cc-by",
+      "usage_restrictions": "Open-access publication; verify licence before redistribution.",
+      "access_status": "local_existing",
+      "blocker_reason": null,
+      "file_format": ".pdf",
+      "spatial_coverage": null,
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": null,
+      "vertical_datum": null,
+      "resolution": null,
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "publication_reference",
+      "source_supports_category": false,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "unverified_secondary",
+      "raw_metadata": {
+        "sha256_checksum": "c45c463f27fd45996b2b56e2e972187d331aedd7072aa85a7d6dff85fa244696",
+        "local_file_path": "data\\raw\\scientific\\lit_oa_013fb05c46f0.pdf",
+        "file_size_bytes": 8205923,
+        "recovered_from": "acquisition_log_verified_file"
+      }
+    },
+    {
+      "record_id": "lit_oa_15c9352f0125",
+      "source_id": "scientific_literature",
+      "title": "Recovered local artifact (lit_oa_15c9352f0125.pdf)",
+      "data_category": "scientific_publication",
+      "provenance_class": "published_secondary",
+      "publisher": "Episodes",
+      "source_url": "https://www.episodes.org/journal/download_pdf.php?doi=10.18814/epiiugs/2020/020041",
+      "download_url": null,
+      "publication_date": "2020-03-01",
+      "discovery_date": "2026-12-26T10:28:20.692906+00:00",
+      "licence": "cc-by-nc",
+      "usage_restrictions": "Open-access publication; verify licence before redistribution.",
+      "access_status": "local_existing",
+      "blocker_reason": null,
+      "file_format": ".pdf",
+      "spatial_coverage": null,
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": null,
+      "vertical_datum": null,
+      "resolution": null,
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "publication_reference",
+      "source_supports_category": false,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "unverified_secondary",
+      "raw_metadata": {
+        "sha256_checksum": "d9c7ccdbd16f0f1588b3b33ec2e0e293ade7ccbe0a06cd412b2de07bf8cc7d4e",
+        "local_file_path": "data\\raw\\scientific\\lit_oa_15c9352f0125.pdf",
+        "file_size_bytes": 1867615,
+        "recovered_from": "acquisition_log_verified_file"
+      }
+    },
+    {
+      "record_id": "lit_oa_7e1ffcb80e6b",
+      "source_id": "scientific_literature",
+      "title": "Recovered local artifact (lit_oa_7e1ffcb80e6b.pdf)",
+      "data_category": "scientific_publication",
+      "provenance_class": "published_secondary",
+      "publisher": "cIRcle (University of British Columbia)",
+      "source_url": "http://hdl.handle.net/2429/23852",
+      "download_url": null,
+      "publication_date": "2010-01-01",
+      "discovery_date": "2026-12-26T10:28:20.695628+00:00",
+      "licence": "open data",
+      "usage_restrictions": "Open-access publication; verify licence before redistribution.",
+      "access_status": "local_existing",
+      "blocker_reason": null,
+      "file_format": ".pdf",
+      "spatial_coverage": null,
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": null,
+      "vertical_datum": null,
+      "resolution": null,
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "publication_reference",
+      "source_supports_category": false,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "unverified_secondary",
+      "raw_metadata": {
+        "sha256_checksum": "aad88759fce76c43e266ad0c89aecb9b760a7aec88cb0fa82f1e0564ed0dcf73",
+        "local_file_path": "data\\raw\\scientific\\lit_oa_7e1ffcb80e6b.pdf",
+        "file_size_bytes": 4935,
+        "recovered_from": "acquisition_log_verified_file"
+      }
+    },
+    {
+      "record_id": "lit_oa_a7b57a01cf70",
+      "source_id": "scientific_literature",
+      "title": "Recovered local artifact (lit_oa_a7b57a01cf70.pdf)",
+      "data_category": "scientific_publication",
+      "provenance_class": "published_secondary",
+      "publisher": "Eprints@CMFRI Open Access Institutional Repository (Central Marine Fisheries Research Institute)",
+      "source_url": "https://eprints.cmfri.org.in/12661/1/Gopalakrishnan_2000_Endemic%20Diversity%20of%20the%20Western%20Ghats.pdf",
+      "download_url": null,
+      "publication_date": "2000-01-01",
+      "discovery_date": "2026-12-26T10:28:20.739604+00:00",
+      "licence": "open data",
+      "usage_restrictions": "Open-access publication; verify licence before redistribution.",
+      "access_status": "local_existing",
+      "blocker_reason": null,
+      "file_format": ".pdf",
+      "spatial_coverage": null,
+      "temporal_coverage": null,
+      "units": null,
+      "horizontal_crs": null,
+      "vertical_datum": null,
+      "resolution": null,
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "publication_reference",
+      "source_supports_category": false,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "unverified_secondary",
+      "raw_metadata": {
+        "sha256_checksum": "8f54cf45de114b9ac562611c1aa6825b3462233eba3d40b910b6e26068c8948b",
+        "local_file_path": "data\\raw\\scientific\\lit_oa_a7b57a01cf70.pdf",
+        "file_size_bytes": 3463334,
+        "recovered_from": "acquisition_log_verified_file"
+      }
+    },
+    {
+      "record_id": "mettur_res_2f1c2b9423fc",
+      "source_id": "tn_agrisnet",
+      "title": "Mettur Reservoir Undated Snapshot (no published observation date)",
+      "data_category": "historical_reservoir_levels",
+      "provenance_class": "directly_observed",
+      "publisher": "Department of Agriculture / WRD, Government of Tamil Nadu",
+      "source_url": "https://tnagriculture.in/ARS/home/reservoir/",
+      "download_url": null,
+      "publication_date": null,
+      "discovery_date": "2026-12-26T09:59:39.771841+00:00",
+      "licence": "Open Data (Government of Tamil Nadu public status bulletin)",
+      "usage_restrictions": "Daily snapshot only (level, storage, inflow, outflow). Reservoir inflow is NOT downstream Cauvery gauge discharge; verify datum before calibration use.",
+      "access_status": "public_open",
+      "blocker_reason": null,
+      "file_format": ".json",
+      "spatial_coverage": {
+        "location": "Mettur Dam / Stanley Reservoir",
+        "river": "Cauvery",
+        "state": "Tamil Nadu"
+      },
+      "temporal_coverage": null,
+      "units": "feet, MCft, cusecs (normalized to m, MCM, m3/s)",
+      "horizontal_crs": null,
+      "vertical_datum": null,
+      "resolution": null,
+      "is_submerged_bathymetry_derived_from_dsm": false,
+      "bathymetry_method": null,
+      "contains_unverified_breach_params": false,
+      "is_local_basin": true,
+      "abstract": null,
+      "doi": null,
+      "extraction": null,
+      "record_kind": "measurement_record",
+      "source_supports_category": true,
+      "contains_actual_measurements": true,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "parsed_undated_snapshot",
+      "raw_metadata": {
+        "observation": {
+          "observation_date": null,
+          "reservoir_name": "METTUR",
+          "level_ft": 61.91,
+          "level_raw": "61.91",
+          "level_unit": "feet",
+          "storage_mcft": 26131.0,
+          "storage_raw": "26131",
+          "storage_unit": "MCft",
+          "inflow_cusecs": 228.0,
+          "inflow_raw": "228",
+          "inflow_unit": "cusecs",
+          "outflow_cusecs": 1003.0,
+          "outflow_raw": "1003",
+          "outflow_unit": "cusecs",
+          "full_depth_ft": 120.0,
+          "full_depth_raw": "120",
+          "full_depth_unit": "feet",
+          "full_capacity_mcft": 93470.0,
+          "full_capacity_raw": "93470",
+          "full_capacity_unit": "MCft",
+          "level_m": 18.870168,
+          "storage_mcm": 739.947518,
+          "inflow_m3_s": 6.456241,
+          "outflow_m3_s": 28.401797,
+          "full_depth_m": 36.576,
+          "full_capacity_mcm": 2646.775651,
+          "source_id": "tn_agrisnet",
+          "source_url": "https://tnagriculture.in/ARS/home/reservoir/",
+          "publisher": "Department of Agriculture / WRD, Government of Tamil Nadu",
+          "retrieved_at": "2026-12-26T09:59:39.753046+00:00",
+          "raw_sha256": "dc58c75d1f4b40370b5a56d018392e2e0bf498753d0c6248994c39a69d7be9bf",
+          "licence": "Open Data (Government of Tamil Nadu public status bulletin)",
+          "access_status": "public_open",
+          "parsing_status": "parsed_undated_snapshot",
+          "dedup_key": "tn_agrisnet:undated:dc58c75d1f4b:mettur",
+          "layout_type": "ars_full_table",
+          "notes": "Single daily snapshot from official Tamil Nadu portal. Reservoir inflow is NOT downstream Cauvery gauge discharge. Historical time series are NOT inferred from this snapshot."
+        },
+        "mettur_rows": [
+          {
+            "observation_date": null,
+            "reservoir_name": "METTUR",
+            "level_ft": 61.91,
+            "level_raw": "61.91",
+            "level_unit": "feet",
+            "storage_mcft": 26131.0,
+            "storage_raw": "26131",
+            "storage_unit": "MCft",
+            "inflow_cusecs": 228.0,
+            "inflow_raw": "228",
+            "inflow_unit": "cusecs",
+            "outflow_cusecs": 1003.0,
+            "outflow_raw": "1003",
+            "outflow_unit": "cusecs",
+            "full_depth_ft": 120.0,
+            "full_depth_raw": "120",
+            "full_depth_unit": "feet",
+            "full_capacity_mcft": 93470.0,
+            "full_capacity_raw": "93470",
+            "full_capacity_unit": "MCft",
+            "level_m": 18.870168,
+            "storage_mcm": 739.947518,
+            "inflow_m3_s": 6.456241,
+            "outflow_m3_s": 28.401797,
+            "full_depth_m": 36.576,
+            "full_capacity_mcm": 2646.775651,
+            "source_id": "tn_agrisnet",
+            "source_url": "https://tnagriculture.in/ARS/home/reservoir/",
+            "publisher": "Department of Agriculture / WRD, Government of Tamil Nadu",
+            "retrieved_at": "2026-12-26T09:59:39.753046+00:00",
+            "raw_sha256": "dc58c75d1f4b40370b5a56d018392e2e0bf498753d0c6248994c39a69d7be9bf",
+            "licence": "Open Data (Government of Tamil Nadu public status bulletin)",
+            "access_status": "public_open",
+            "parsing_status": "parsed_undated_snapshot",
+            "dedup_key": "tn_agrisnet:undated:dc58c75d1f4b:mettur",
+            "layout_type": "ars_full_table",
+            "notes": "Single daily snapshot from official Tamil Nadu portal. Reservoir inflow is NOT downstream Cauvery gauge discharge. Historical time series are NOT inferred from this snapshot."
+          }
+        ],
+        "layout_type": "ars_full_table",
+        "date_status": "retrieval_date_only",
+        "retrieved_at": "2026-12-26T09:59:39.753046+00:00",
+        "raw_sha256": "dc58c75d1f4b40370b5a56d018392e2e0bf498753d0c6248994c39a69d7be9bf",
+        "parsing_status": "parsed_undated_snapshot",
+        "dedup_key": "tn_agrisnet:undated:dc58c75d1f4b:mettur",
+        "is_duplicate": false,
+        "local_json_path": "data\\raw\\hydrology\\mettur_reservoir\\mettur_undated_dc58c75d.json",
+        "local_html_path": "data\\raw\\hydrology\\mettur_reservoir\\mettur_undated_dc58c75d.html",
+        "limitation_note": "Single daily snapshot from official Tamil Nadu portal. Reservoir inflow is NOT downstream Cauvery gauge discharge. Historical time series are NOT inferred from this snapshot."
+      }
+    }
+  ],
+  "readiness_assessment": {
+    "assessed_at": "2026-12-26T12:16:15.391660+00:00",
+    "simulation_ready": false,
+    "gate3_status": "blocked_missing_evidence",
+    "governance_note": "Datasets downloaded or discovered do NOT automatically make DamSafe simulation-ready. Gate 3 requires verified bathymetry, compatible vertical datum, justified breach parameters, and real validation observations.",
+    "available_data_categories": [],
+    "sufficient_evidence_categories": [],
+    "partial_evidence_categories": {
+      "dem_dtm": {
+        "category": "dem_dtm",
+        "evidence_state": "partial",
+        "record_ids": [
+          "bhuvan_local_683e2a1467cd",
+          "bhuvan_local_9dc8a447d676"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "remotely_sensed"
+        ],
+        "temporal_validity": "not_applicable",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Remotely sensed surface model (e.g. CartoDEM DSM) is NOT bare-earth DTM or submerged bathymetry.",
+          "Vertical datum is unverified in raster metadata."
+        ],
+        "remaining_requirements": [
+          "Verify authoritative vertical datum metadata.",
+          "Confirm bare-earth DTM suitability and supplement with surveyed riverbed bathymetry."
+        ]
+      },
+      "reservoir_elevation_storage": {
+        "category": "reservoir_elevation_storage",
+        "evidence_state": "partial",
+        "record_ids": [
+          "mettur_res_2f1c2b9423fc"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "directly_observed"
+        ],
+        "temporal_validity": "retrieval_date_only_undated",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Only a single level-storage pair (plus full depth/capacity) is available; NOT a complete elevation-storage curve."
+        ],
+        "remaining_requirements": [
+          "Acquire authoritative Mettur/Stanley Reservoir elevation-area-capacity curve from CWC/TNWRD."
+        ]
+      },
+      "historical_reservoir_levels": {
+        "category": "historical_reservoir_levels",
+        "evidence_state": "partial",
+        "record_ids": [
+          "mettur_res_2f1c2b9423fc"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "directly_observed"
+        ],
+        "temporal_validity": "retrieval_date_only_undated",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Only a single reservoir snapshot exists (undated snapshots must NOT count as historical time-series points)."
+        ],
+        "remaining_requirements": [
+          "Acquire multi-date, officially dated historical Mettur reservoir water-level time series."
+        ]
+      },
+      "inflow_outflow": {
+        "category": "inflow_outflow",
+        "evidence_state": "partial",
+        "record_ids": [
+          "mettur_res_2f1c2b9423fc"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "directly_observed"
+        ],
+        "temporal_validity": "retrieval_date_only_undated",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Single inflow/outflow snapshot is NOT a historical hydrograph or downstream Cauvery gauge discharge."
+        ],
+        "remaining_requirements": [
+          "Acquire dated inflow/outflow hydrographs covering relevant flood events."
+        ]
+      },
+      "scientific_publication": {
+        "category": "scientific_publication",
+        "evidence_state": "partial",
+        "record_ids": [
+          "lit_oa_013fb05c46f0",
+          "lit_oa_15c9352f0125",
+          "lit_oa_7e1ffcb80e6b",
+          "lit_oa_a7b57a01cf70"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "published_secondary"
+        ],
+        "temporal_validity": "not_applicable",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Secondary literature supports methodology/context only; does not replace empirical hydraulic inputs."
+        ],
+        "remaining_requirements": [
+          "Verify DOI, basin relevance, and empirical provenance before citing as site evidence."
+        ]
+      }
+    },
+    "missing_data_categories": [
+      "channel_geometry",
+      "dam_engineering_breach",
+      "flood_observations",
+      "gauge_discharge",
+      "land_cover_roughness",
+      "rainfall_catchment",
+      "river_bathymetry",
+      "river_cross_sections"
+    ],
+    "category_evidence": {
+      "dem_dtm": {
+        "category": "dem_dtm",
+        "evidence_state": "partial",
+        "record_ids": [
+          "bhuvan_local_683e2a1467cd",
+          "bhuvan_local_9dc8a447d676"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "remotely_sensed"
+        ],
+        "temporal_validity": "not_applicable",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Remotely sensed surface model (e.g. CartoDEM DSM) is NOT bare-earth DTM or submerged bathymetry.",
+          "Vertical datum is unverified in raster metadata."
+        ],
+        "remaining_requirements": [
+          "Verify authoritative vertical datum metadata.",
+          "Confirm bare-earth DTM suitability and supplement with surveyed riverbed bathymetry."
+        ]
+      },
+      "river_bathymetry": {
+        "category": "river_bathymetry",
+        "evidence_state": "missing",
+        "record_ids": [
+          "bathy_3a969e2ea85e"
+        ],
+        "local_file_available": false,
+        "provenance": [
+          "unverified_reference"
+        ],
+        "temporal_validity": "missing",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Only remote/portal/catalogue references exist locally; no verified file acquired."
+        ],
+        "remaining_requirements": [
+          "Acquire verified local dataset for 'river_bathymetry'."
+        ]
+      },
+      "river_cross_sections": {
+        "category": "river_cross_sections",
+        "evidence_state": "missing",
+        "record_ids": [
+          "xs_858cb1a9427c"
+        ],
+        "local_file_available": false,
+        "provenance": [
+          "unverified_reference"
+        ],
+        "temporal_validity": "missing",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Only remote/portal/catalogue references exist locally; no verified file acquired."
+        ],
+        "remaining_requirements": [
+          "Acquire verified local dataset for 'river_cross_sections'."
+        ]
+      },
+      "channel_geometry": {
+        "category": "channel_geometry",
+        "evidence_state": "missing",
+        "record_ids": [],
+        "local_file_available": false,
+        "provenance": [],
+        "temporal_validity": "missing",
+        "spatial_relevance": "unknown",
+        "known_limitations": [],
+        "remaining_requirements": [
+          "Acquire verified local dataset for 'channel_geometry'."
+        ]
+      },
+      "reservoir_elevation_storage": {
+        "category": "reservoir_elevation_storage",
+        "evidence_state": "partial",
+        "record_ids": [
+          "mettur_res_2f1c2b9423fc"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "directly_observed"
+        ],
+        "temporal_validity": "retrieval_date_only_undated",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Only a single level-storage pair (plus full depth/capacity) is available; NOT a complete elevation-storage curve."
+        ],
+        "remaining_requirements": [
+          "Acquire authoritative Mettur/Stanley Reservoir elevation-area-capacity curve from CWC/TNWRD."
+        ]
+      },
+      "historical_reservoir_levels": {
+        "category": "historical_reservoir_levels",
+        "evidence_state": "partial",
+        "record_ids": [
+          "mettur_res_2f1c2b9423fc"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "directly_observed"
+        ],
+        "temporal_validity": "retrieval_date_only_undated",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Only a single reservoir snapshot exists (undated snapshots must NOT count as historical time-series points)."
+        ],
+        "remaining_requirements": [
+          "Acquire multi-date, officially dated historical Mettur reservoir water-level time series."
+        ]
+      },
+      "inflow_outflow": {
+        "category": "inflow_outflow",
+        "evidence_state": "partial",
+        "record_ids": [
+          "mettur_res_2f1c2b9423fc"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "directly_observed"
+        ],
+        "temporal_validity": "retrieval_date_only_undated",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Single inflow/outflow snapshot is NOT a historical hydrograph or downstream Cauvery gauge discharge."
+        ],
+        "remaining_requirements": [
+          "Acquire dated inflow/outflow hydrographs covering relevant flood events."
+        ]
+      },
+      "gauge_discharge": {
+        "category": "gauge_discharge",
+        "evidence_state": "missing",
+        "record_ids": [],
+        "local_file_available": false,
+        "provenance": [],
+        "temporal_validity": "missing",
+        "spatial_relevance": "unknown",
+        "known_limitations": [],
+        "remaining_requirements": [
+          "Acquire verified local dataset for 'gauge_discharge'."
+        ]
+      },
+      "rainfall_catchment": {
+        "category": "rainfall_catchment",
+        "evidence_state": "missing",
+        "record_ids": [],
+        "local_file_available": false,
+        "provenance": [],
+        "temporal_validity": "missing",
+        "spatial_relevance": "unknown",
+        "known_limitations": [],
+        "remaining_requirements": [
+          "Acquire verified local dataset for 'rainfall_catchment'."
+        ]
+      },
+      "land_cover_roughness": {
+        "category": "land_cover_roughness",
+        "evidence_state": "missing",
+        "record_ids": [],
+        "local_file_available": false,
+        "provenance": [],
+        "temporal_validity": "missing",
+        "spatial_relevance": "unknown",
+        "known_limitations": [],
+        "remaining_requirements": [
+          "Acquire verified local dataset for 'land_cover_roughness'."
+        ]
+      },
+      "dam_engineering_breach": {
+        "category": "dam_engineering_breach",
+        "evidence_state": "missing",
+        "record_ids": [],
+        "local_file_available": false,
+        "provenance": [],
+        "temporal_validity": "missing",
+        "spatial_relevance": "unknown",
+        "known_limitations": [],
+        "remaining_requirements": [
+          "Acquire verified local dataset for 'dam_engineering_breach'."
+        ]
+      },
+      "flood_observations": {
+        "category": "flood_observations",
+        "evidence_state": "missing",
+        "record_ids": [],
+        "local_file_available": false,
+        "provenance": [],
+        "temporal_validity": "missing",
+        "spatial_relevance": "unknown",
+        "known_limitations": [],
+        "remaining_requirements": [
+          "Acquire verified local dataset for 'flood_observations'."
+        ]
+      },
+      "scientific_publication": {
+        "category": "scientific_publication",
+        "evidence_state": "partial",
+        "record_ids": [
+          "lit_oa_013fb05c46f0",
+          "lit_oa_15c9352f0125",
+          "lit_oa_7e1ffcb80e6b",
+          "lit_oa_a7b57a01cf70"
+        ],
+        "local_file_available": true,
+        "provenance": [
+          "published_secondary"
+        ],
+        "temporal_validity": "not_applicable",
+        "spatial_relevance": "local_basin",
+        "known_limitations": [
+          "Secondary literature supports methodology/context only; does not replace empirical hydraulic inputs."
+        ],
+        "remaining_requirements": [
+          "Verify DOI, basin relevance, and empirical provenance before citing as site evidence."
+        ]
+      }
+    },
+    "discovered_record_count": 10,
+    "acquired_file_count": 4,
+    "data_quality_summary": {
+      "total": 10,
+      "pass": 4,
+      "warning": 6,
+      "fail": 0
+    },
+    "spatial_coverage_gaps": [
+      "No surveyed submerged channel bathymetry or cross-sections for downstream Cauvery reach."
+    ],
+    "temporal_coverage_gaps": [
+      "Missing multi-year historical Mettur reservoir water-level time series.",
+      "Missing historical inflow/outflow hydrographs for boundary conditions.",
+      "Missing catchment rainfall time series for flood-routing context."
+    ],
+    "vertical_datum_compatibility": {
+      "status": "unverified",
+      "observed_datums": [],
+      "unverified_elevation_records": 4
+    },
+    "hydrodynamic_model_input_readiness": {
+      "dualsphysics_ready": false,
+      "delft3d_fm_ready": false,
+      "blockers": [
+        "Surveyed bathymetry / cross-sections missing or unverified",
+        "Vertical datum consistency unverified across datasets",
+        "Breach parameters not officially verified"
+      ]
+    },
+    "calibration_and_validation_readiness": {
+      "ready": false,
+      "has_observed_flood_extents": false,
+      "has_gauge_discharge_series": false,
+      "note": "No independent observed Mettur flood high-water marks or verified gauge calibration series acquired yet."
+    },
+    "unresolved_gap_count": 11,
+    "critical_gap_count": 5
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-26T12:16:15.405889+00:00",
+  "gap_count": 11,
+  "critical_count": 5,
+  "gaps": [
+    {
+      "gap_id": "gap_dem_vertical_datum",
+      "data_category": "dem_dtm",
+      "severity": "critical",
+      "status": "unverified",
+      "description": "DEM vertical datum metadata is unverified for local/discovered elevation tiles (e.g., Bhuvan CartoDEM vertical datum is null).",
+      "affected_sources": [
+        "nrsc_bhuvan"
+      ],
+      "blocker_reason": null,
+      "impact": "Cannot confirm datum compatibility with reservoir levels or cross-sections.",
+      "recommended_next_step": "Verify authoritative vertical datum documentation (e.g., WGS84/EGM96/EGM2008/MSL) before combining elevation datasets."
+    },
+    {
+      "gap_id": "gap_river_bathymetry",
+      "data_category": "river_bathymetry",
+      "severity": "critical",
+      "status": "blocked",
+      "description": "Surveyed submerged 'river_bathymetry' data for the Cauvery River downstream of Mettur Dam are not yet acquired locally.",
+      "affected_sources": [
+        "cauvery_bathymetry"
+      ],
+      "blocker_reason": "https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>; https://cwc.gov.in/: no structured submerged bathymetry dataset exposed; https://indiawris.gov.in/wris/: <urlopen error timed out>",
+      "impact": "Land-surface DEMs (CartoDEM/COP-DEM/NASADEM) do not measure submerged riverbed geometry; SPH and Delft3D FM bed elevations remain unverified.",
+      "recommended_next_step": "Obtain surveyed cross-sections/bathymetry from TNWRD or CWC, or document an explicit scientifically defensible estimation method."
+    },
+    {
+      "gap_id": "gap_river_cross_sections",
+      "data_category": "river_cross_sections",
+      "severity": "critical",
+      "status": "blocked",
+      "description": "Surveyed submerged 'river_cross_sections' data for the Cauvery River downstream of Mettur Dam are not yet acquired locally.",
+      "affected_sources": [
+        "cauvery_cross_sections"
+      ],
+      "blocker_reason": "https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>; https://cwc.gov.in/: no structured cross-section survey dataset exposed",
+      "impact": "Land-surface DEMs (CartoDEM/COP-DEM/NASADEM) do not measure submerged riverbed geometry; SPH and Delft3D FM bed elevations remain unverified.",
+      "recommended_next_step": "Obtain surveyed cross-sections/bathymetry from TNWRD or CWC, or document an explicit scientifically defensible estimation method."
+    },
+    {
+      "gap_id": "gap_channel_geometry",
+      "data_category": "channel_geometry",
+      "severity": "high",
+      "status": "missing",
+      "description": "No local, acquired, or discovered dataset available for 'channel_geometry'.",
+      "affected_sources": [],
+      "blocker_reason": null,
+      "impact": "Prevents complete physical setup or validation of Mettur Dam–Cauvery model.",
+      "recommended_next_step": "Request official dataset from CWC / TNWRD / India-WRIS or conduct peer-reviewed literature extraction."
+    },
+    {
+      "gap_id": "gap_reservoir_elevation_storage",
+      "data_category": "reservoir_elevation_storage",
+      "severity": "medium",
+      "status": "blocked",
+      "description": "Access to 'reservoir_elevation_storage' is gated or incomplete.",
+      "affected_sources": [
+        "mettur_eac"
+      ],
+      "blocker_reason": "https://cwc.gov.in/: No static HTML tables found.; https://indiawris.gov.in/wris/: <urlopen error timed out>; https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>",
+      "impact": "Reduces temporal/spatial coverage for hydrological boundary conditions.",
+      "recommended_next_step": "Complete authenticated portal export manually or provide credentials through environment variables where supported."
+    },
+    {
+      "gap_id": "gap_inflow_outflow",
+      "data_category": "inflow_outflow",
+      "severity": "high",
+      "status": "missing",
+      "description": "No local, acquired, or discovered dataset available for 'inflow_outflow'.",
+      "affected_sources": [],
+      "blocker_reason": null,
+      "impact": "Prevents complete physical setup or validation of Mettur Dam–Cauvery model.",
+      "recommended_next_step": "Request official dataset from CWC / TNWRD / India-WRIS or conduct peer-reviewed literature extraction."
+    },
+    {
+      "gap_id": "gap_gauge_discharge",
+      "data_category": "gauge_discharge",
+      "severity": "high",
+      "status": "missing",
+      "description": "No local, acquired, or discovered dataset available for 'gauge_discharge'.",
+      "affected_sources": [],
+      "blocker_reason": null,
+      "impact": "Prevents complete physical setup or validation of Mettur Dam–Cauvery model.",
+      "recommended_next_step": "Request official dataset from CWC / TNWRD / India-WRIS or conduct peer-reviewed literature extraction."
+    },
+    {
+      "gap_id": "gap_rainfall_catchment",
+      "data_category": "rainfall_catchment",
+      "severity": "high",
+      "status": "missing",
+      "description": "No local, acquired, or discovered dataset available for 'rainfall_catchment'.",
+      "affected_sources": [],
+      "blocker_reason": null,
+      "impact": "Prevents complete physical setup or validation of Mettur Dam–Cauvery model.",
+      "recommended_next_step": "Request official dataset from CWC / TNWRD / India-WRIS or conduct peer-reviewed literature extraction."
+    },
+    {
+      "gap_id": "gap_land_cover_roughness",
+      "data_category": "land_cover_roughness",
+      "severity": "high",
+      "status": "missing",
+      "description": "No local, acquired, or discovered dataset available for 'land_cover_roughness'.",
+      "affected_sources": [],
+      "blocker_reason": null,
+      "impact": "Prevents complete physical setup or validation of Mettur Dam–Cauvery model.",
+      "recommended_next_step": "Request official dataset from CWC / TNWRD / India-WRIS or conduct peer-reviewed literature extraction."
+    },
+    {
+      "gap_id": "gap_dam_engineering_breach",
+      "data_category": "dam_engineering_breach",
+      "severity": "critical",
+      "status": "missing",
+      "description": "No local, acquired, or discovered dataset available for 'dam_engineering_breach'.",
+      "affected_sources": [],
+      "blocker_reason": null,
+      "impact": "Prevents complete physical setup or validation of Mettur Dam–Cauvery model.",
+      "recommended_next_step": "Request official dataset from CWC / TNWRD / India-WRIS or conduct peer-reviewed literature extraction."
+    },
+    {
+      "gap_id": "gap_flood_observations",
+      "data_category": "flood_observations",
+      "severity": "critical",
+      "status": "missing",
+      "description": "No local, acquired, or discovered dataset available for 'flood_observations'.",
+      "affected_sources": [],
+      "blocker_reason": null,
+      "impact": "Prevents complete physical setup or validation of Mettur Dam–Cauvery model.",
+      "recommended_next_step": "Request official dataset from CWC / TNWRD / India-WRIS or conduct peer-reviewed literature extraction."
+    }
+  ]
+}

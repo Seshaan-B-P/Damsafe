@@ -1,0 +1,56 @@
+{
+  "project_name": "DamSafe - Mettur Dam Scientific Data Research",
+  "study_area_name": "Mettur Dam - Cauvery River, Tamil Nadu, India",
+  "river_basin": "Cauvery",
+  "bbox_epsg4326": {
+    "west": 77.70,
+    "south": 11.70,
+    "east": 77.95,
+    "north": 11.90
+  },
+  "search_queries": [
+    "Mettur Dam Cauvery dam break flood inundation",
+    "Cauvery River bathymetry cross section Mettur",
+    "Stanley Reservoir Mettur inflow outflow elevation storage",
+    "Cauvery River hydrodynamic modelling HEC-RAS Delft3D SPH"
+  ],
+  "enabled_sources": [
+    "nrsc_bhuvan",
+    "cwc",
+    "india_wris",
+    "tn_wrd",
+    "tn_agrisnet",
+    "mettur_eac",
+    "cauvery_bathymetry",
+    "cauvery_cross_sections",
+    "survey_of_india",
+    "copernicus_cdse",
+    "usgs_earthexplorer",
+    "nasa_earthdata",
+    "scientific_literature"
+  ],
+  "allowed_licences": [
+    "cc0",
+    "cc0-1.0",
+    "cc-by",
+    "cc-by-4.0",
+    "cc-by-3.0",
+    "cc-by-sa",
+    "cc-by-sa-4.0",
+    "public domain",
+    "public-domain",
+    "open data",
+    "copernicus open",
+    "open government license",
+    "godl-india"
+  ],
+  "max_results_per_source": 10,
+  "max_downloads_per_run": 10,
+  "request_timeout_s": 20.0,
+  "max_retries": 3,
+  "backoff_base_s": 0.5,
+  "user_agent": "DamSafe-Research/0.1.0 (SIH26161 scientific research)",
+  "catalogue_dir": "data/metadata/scientific_research",
+  "raw_base_dir": "data/raw",
+  "require_licence_check": true
+}

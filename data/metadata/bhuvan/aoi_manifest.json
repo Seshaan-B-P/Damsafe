@@ -1,0 +1,21 @@
+{
+  "aoi_name": "mettur_cauvery_initial",
+  "crs": "EPSG:4326",
+  "bounds": {
+    "west": 77.7,
+    "south": 11.7,
+    "east": 77.95,
+    "north": 11.9
+  },
+  "portal_url": "https://bhuvan-app3.nrsc.gov.in/data/download/",
+  "category": "Project",
+  "product": "CartoDEM Version-3 R1",
+  "resolution_arcsec": 1.0,
+  "approx_resolution_m": 32.0,
+  "daily_download_limit": 10,
+  "selected_tiles": [],
+  "tile_metadata": {},
+  "is_final_simulation_domain": false,
+  "created_timestamp": "2026-12-25T05:02:38.421306+00:00",
+  "notes": "Initial exploratory AOI for Mettur Dam and downstream Cauvery River. Not assumed to be the final hydraulic simulation domain. Download tiles interactively via the official Bhuvan portal."
+}

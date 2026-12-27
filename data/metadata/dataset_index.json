@@ -1,0 +1,96 @@
+{
+  "1344154e-c848-47d8-a555-78763445dcd0": {
+    "dataset_id": "1344154e-c848-47d8-a555-78763445dcd0",
+    "dataset_name": "Synthetic Test DEM",
+    "data_category": "dem",
+    "original_filename": "synthetic_dem.asc",
+    "original_source": "Test Suite",
+    "source_url": null,
+    "acquisition_date": null,
+    "registration_timestamp": "2026-12-22T15:43:09.841584+00:00",
+    "file_format": ".asc",
+    "file_size_bytes": 257,
+    "sha256_checksum": "816d6e2a93cb7218c642ebef88bbe1f6abba7d80a9dad861492417571d8af3eb",
+    "horizontal_crs": "EPSG:32643",
+    "vertical_datum": "EGM96",
+    "spatial_resolution_m": 10.0,
+    "spatial_bounds": null,
+    "measurement_units": "metres",
+    "provenance": "estimated",
+    "verification_status": "unverified",
+    "processing_history": [
+      {
+        "step": "registration",
+        "timestamp": "2026-12-22T15:43:09.841523+00:00",
+        "tool": "damsafe data register",
+        "description": "Registered synthetic_dem.asc from tests\\fixtures\\synthetic_dem.asc"
+      }
+    ]
+  },
+  "519208f2-ad5c-4df5-ae82-a86e3964d792": {
+    "dataset_id": "519208f2-ad5c-4df5-ae82-a86e3964d792",
+    "dataset_name": "Bhuvan CartoDEM - cdnc43f",
+    "data_category": "dem",
+    "original_filename": "cdnc43f.tif",
+    "original_source": "NRSC Bhuvan (Project / CartoDEM Version-3 R1)",
+    "source_url": "https://bhuvan-app3.nrsc.gov.in/data/download/",
+    "acquisition_date": "2026-12-25",
+    "registration_timestamp": "2026-12-25T04:17:25.775570+00:00",
+    "file_format": ".tif",
+    "file_size_bytes": 26642329,
+    "sha256_checksum": "9dc8a447d676ea7fffc576a9aed99a2a049772dac1bdf8ff0b45aaf68f763d3a",
+    "horizontal_crs": "EPSG:4326",
+    "vertical_datum": null,
+    "spatial_resolution_m": 32.0,
+    "spatial_bounds": {
+      "minx": 76.99986111111112,
+      "miny": 11.00013888888889,
+      "maxx": 77.99986111111112,
+      "maxy": 12.00013888888889
+    },
+    "measurement_units": null,
+    "provenance": "estimated",
+    "verification_status": "unverified",
+    "processing_history": [
+      {
+        "step": "registration",
+        "timestamp": "2026-12-25T04:17:25.775538+00:00",
+        "tool": "damsafe data register",
+        "description": "Registered cdnc43f.tif from D:\\Projects\\Damsafe\\data\\raw\\dem\\bhuvan\\extracted\\C1_DEM_16B_2005-2014_v3_R-1_77E11N_c43f_84279f323001\\cdnc43f_v3r1\\cdnc43f.tif"
+      }
+    ]
+  },
+  "62b51e78-5336-4f4f-a706-b334585be4e9": {
+    "dataset_id": "62b51e78-5336-4f4f-a706-b334585be4e9",
+    "dataset_name": "Bhuvan CartoDEM - cdnc43f_dem_srtm",
+    "data_category": "dem",
+    "original_filename": "cdnc43f_dem_srtm.tif",
+    "original_source": "NRSC Bhuvan (Project / CartoDEM Version-3 R1)",
+    "source_url": "https://bhuvan-app3.nrsc.gov.in/data/download/",
+    "acquisition_date": "2026-12-25",
+    "registration_timestamp": "2026-12-25T04:17:26.140670+00:00",
+    "file_format": ".tif",
+    "file_size_bytes": 13334425,
+    "sha256_checksum": "683e2a1467cd546907d1592909d63235275e9724bdd860d11a270283dbe21afb",
+    "horizontal_crs": "EPSG:4326",
+    "vertical_datum": null,
+    "spatial_resolution_m": 32.0,
+    "spatial_bounds": {
+      "minx": 76.99986111111112,
+      "miny": 11.00013888888889,
+      "maxx": 77.99986111111112,
+      "maxy": 12.00013888888889
+    },
+    "measurement_units": null,
+    "provenance": "estimated",
+    "verification_status": "unverified",
+    "processing_history": [
+      {
+        "step": "registration",
+        "timestamp": "2026-12-25T04:17:26.140626+00:00",
+        "tool": "damsafe data register",
+        "description": "Registered cdnc43f_dem_srtm.tif from D:\\Projects\\Damsafe\\data\\raw\\dem\\bhuvan\\extracted\\C1_DEM_16B_2005-2014_v3_R-1_77E11N_c43f_84279f323001\\cdnc43f_v3r1\\cdnc43f_dem_srtm.tif"
+      }
+    ]
+  }
+}

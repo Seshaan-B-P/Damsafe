@@ -1,0 +1,118 @@
+# =============================================================================
+# DamSafe — .gitignore
+# =============================================================================
+# Keep raw datasets, generated outputs, and model run artifacts out of Git.
+# Empty directories are preserved with .gitkeep files.
+
+# --- Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+*.whl
+.installed.cfg
+*.pyc
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+.env
+.venv/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.*.sw[a-z]
+*.proj
+*.user
+
+# --- Temporary / log files ---
+*.tmp
+*.temp
+*.log
+*.bac
+*.bak
+*.orig
+
+# --- Data: raw, processed, metadata (keep dirs via .gitkeep) ---
+data/raw/**/*
+!data/raw/.gitkeep
+!data/raw/dem/.gitkeep
+!data/raw/river/.gitkeep
+!data/raw/dam/.gitkeep
+!data/raw/hydrology/.gitkeep
+!data/raw/satellite/.gitkeep
+
+data/processed/**/*
+!data/processed/.gitkeep
+
+# data/metadata/ is version-controlled: dataset manifests, provenance records,
+# CRS information, vertical datum records, and processing metadata.
+
+# --- Generated simulation outputs (keep dirs via .gitkeep) ---
+outputs/sph/**/*
+!outputs/sph/.gitkeep
+
+outputs/delft3d/**/*
+!outputs/delft3d/.gitkeep
+
+outputs/comparison/**/*
+!outputs/comparison/.gitkeep
+
+outputs/gis/**/*
+!outputs/gis/.gitkeep
+
+# --- Model runs and benchmarks (keep dirs via .gitkeep) ---
+models/dualsphysics/benchmark/**/*
+!models/dualsphysics/benchmark/.gitkeep
+
+models/dualsphysics/mettur/**/*
+!models/dualsphysics/mettur/.gitkeep
+
+models/delft3d/benchmark/**/*
+!models/delft3d/benchmark/.gitkeep
+
+models/delft3d/mettur/**/*
+!models/delft3d/mettur/.gitkeep
+
+# --- Test fixtures: small synthetic datasets and configs are committed ---
+# Ignore only genuinely large or temporary test artifacts
+tests/fixtures/**/*.tmp
+tests/fixtures/**/*.temp
+tests/fixtures/**/*.bak
+tests/fixtures/**/*.orig
+tests/fixtures/**/*.zip
+tests/fixtures/**/*.tar.gz
+tests/fixtures/**/*.7z
+tests/fixtures/**/*.rar
+tests/fixtures/**/*.iso
+tests/fixtures/**/*.dmg
+tests/fixtures/**/*.img
+tests/fixtures/**/*.bin
+tests/fixtures/**/*.dat
+tests/fixtures/**/*.out
+tests/fixtures/**/*.res
+
+# --- OS-generated ---
+.DS_Store

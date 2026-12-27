@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-26T12:16:15.391764+00:00",
+  "source_count": 13,
+  "sources": [
+    {
+      "source_id": "nrsc_bhuvan",
+      "name": "NRSC / Bhuvan",
+      "publisher": "National Remote Sensing Centre (ISRO)",
+      "source_type": "government_geoportal",
+      "portal_url": "https://bhuvan-app3.nrsc.gov.in/data/download/",
+      "api_endpoint": null,
+      "access_method": "interactive_portal_and_local_import",
+      "access_status": "captcha_blocked",
+      "requires_auth": true,
+      "requires_captcha": true,
+      "licence": "NRSC Bhuvan Open Data (registration & attribution required)",
+      "usage_restrictions": "Interactive login and CAPTCHA required; NRSC limits CartoDEM downloads to 10 tiles/day. Reuses existing local import workflow.",
+      "supported_categories": [
+        "dem_dtm",
+        "land_cover_roughness"
+      ],
+      "blocker_reason": "Requires authenticated browser session and CAPTCHA verification at Bhuvan portal; automated download is prohibited.",
+      "notes": "Local imported CartoDEM tiles are automatically inventoried via damsafe.data.bhuvan."
+    },
+    {
+      "source_id": "cwc",
+      "name": "Central Water Commission (CWC)",
+      "publisher": "Central Water Commission, Ministry of Jal Shakti, India",
+      "source_type": "government_agency",
+      "portal_url": "https://cwc.gov.in/",
+      "api_endpoint": null,
+      "access_method": "portal_and_manual_request",
+      "access_status": "manual_approval",
+      "requires_auth": true,
+      "requires_captcha": false,
+      "licence": "Government Open Data License / CWC Terms (varies by series)",
+      "usage_restrictions": "Daily bulletins are published as PDF/web summaries; historical river gauge, discharge, and cross-section records for interstate basins (Cauvery) may require formal request or National Water Data Portal login.",
+      "supported_categories": [
+        "reservoir_elevation_storage",
+        "historical_reservoir_levels",
+        "inflow_outflow",
+        "gauge_discharge",
+        "river_cross_sections"
+      ],
+      "blocker_reason": "No stable unauthenticated REST API for Mettur Dam historical time-series or surveyed cross-sections; classified data require manual approval.",
+      "notes": ""
+    },
+    {
+      "source_id": "india_wris",
+      "name": "India-WRIS",
+      "publisher": "CWC & NRSC (ISRO)",
+      "source_type": "government_geoportal",
+      "portal_url": "https://indiawris.gov.in/wris/",
+      "api_endpoint": null,
+      "access_method": "webgis_portal",
+      "access_status": "auth_required",
+      "requires_auth": true,
+      "requires_captcha": true,
+      "licence": "GODL-India / India-WRIS Terms of Use",
+      "usage_restrictions": "Interactive WebGIS filtering, session token, and/or registration required for bulk hydro-meteorological and reservoir exports.",
+      "supported_categories": [
+        "reservoir_elevation_storage",
+        "historical_reservoir_levels",
+        "inflow_outflow",
+        "gauge_discharge",
+        "rainfall_catchment",
+        "river_bathymetry"
+      ],
+      "blocker_reason": "Bulk programmatic download endpoints are session/CAPTCHA-gated; must not bypass access controls.",
+      "notes": ""
+    },
+    {
+      "source_id": "tn_wrd",
+      "name": "Tamil Nadu Water Resources Department",
+      "publisher": "Water Resources Department, Government of Tamil Nadu",
+      "source_type": "state_government_agency",
+      "portal_url": "https://www.wrd.tn.gov.in/",
+      "api_endpoint": null,
+      "access_method": "portal_and_manual_request",
+      "access_status": "restricted",
+      "requires_auth": false,
+      "requires_captcha": false,
+      "licence": "Government of Tamil Nadu Public Record (verify redistribution terms)",
+      "usage_restrictions": "Public pages publish general reservoir information; as-built dam drawings, spillway rating curves, bathymetry, and breach-study inputs are restricted official engineering records.",
+      "supported_categories": [
+        "dam_engineering_breach",
+        "reservoir_elevation_storage",
+        "historical_reservoir_levels",
+        "river_cross_sections",
+        "flood_observations"
+      ],
+      "blocker_reason": "No public machine-readable API; surveyed cross-sections, bathymetry, and as-built geometry require official department release.",
+      "notes": ""
+    },
+    {
+      "source_id": "tn_agrisnet",
+      "name": "Tamil Nadu Reservoir Observations (TN Agriculture / Agrisnet)",
+      "publisher": "Department of Agriculture / WRD, Government of Tamil Nadu",
+      "source_type": "state_government_portal",
+      "portal_url": "https://tnagriculture.in/ARS/home/reservoir/",
+      "api_endpoint": "https://tnagriculture.in/ARS/home/reservoir/",
+      "access_method": "public_html_report",
+      "access_status": "public_open",
+      "requires_auth": false,
+      "requires_captcha": false,
+      "licence": "Open Data (Government of Tamil Nadu public status bulletin)",
+      "usage_restrictions": "Daily snapshot only (level, storage, inflow, outflow). Reservoir inflow is NOT downstream Cauvery gauge discharge; verify datum before calibration use.",
+      "supported_categories": [
+        "historical_reservoir_levels",
+        "inflow_outflow"
+      ],
+      "blocker_reason": null,
+      "notes": "Official variants: https://tnagriculture.in/ARS/home/reservoir/ ; https://www.tnagrisnet.tn.gov.in/ARS/home/reservoir ; https://tnagriculture.in/people_app/more/reservoir/en/ . Handled by MetturReservoirObservationsConnector."
+    },
+    {
+      "source_id": "survey_of_india",
+      "name": "Survey of India",
+      "publisher": "Survey of India, Department of Science & Technology",
+      "source_type": "national_mapping_agency",
+      "portal_url": "https://onlinemaps.surveyofindia.gov.in/",
+      "api_endpoint": null,
+      "access_method": "authenticated_portal",
+      "access_status": "auth_required",
+      "requires_auth": true,
+      "requires_captcha": true,
+      "licence": "Survey of India Open Series Map Terms",
+      "usage_restrictions": "Requires registered account, mobile OTP/login, and CAPTCHA verification to download Open Series Maps (OSM) or geodetic/datum references.",
+      "supported_categories": [
+        "dem_dtm",
+        "channel_geometry"
+      ],
+      "blocker_reason": "Portal requires authenticated OTP login and CAPTCHA; high-accuracy contours and datum transformation grids are not anonymously downloadable.",
+      "notes": ""
+    },
+    {
+      "source_id": "copernicus_cdse",
+      "name": "Copernicus Data Space Ecosystem (CDSE)",
+      "publisher": "European Space Agency / Copernicus Programme",
+      "source_type": "stac_odata_api",
+      "portal_url": "https://dataspace.copernicus.eu/",
+      "api_endpoint": "https://stac.dataspace.copernicus.eu/v1/search",
+      "access_method": "public_stac_discovery_auth_download",
+      "access_status": "public_open",
+      "requires_auth": true,
+      "requires_captcha": false,
+      "licence": "Copernicus Open (free & open; GLO-30 requires CCM profile acceptance)",
+      "usage_restrictions": "Metadata discovery via STAC/OData is public. Downloading raster products requires a free CDSE account/OAuth2 token. COP-DEM GLO-30 also requires CCM access opt-in in user profile.",
+      "supported_categories": [
+        "dem_dtm",
+        "land_cover_roughness",
+        "flood_observations"
+      ],
+      "blocker_reason": null,
+      "notes": "STAC discovery runs without credentials; download URLs are flagged auth_required when no token is configured."
+    },
+    {
+      "source_id": "usgs_earthexplorer",
+      "name": "USGS EarthExplorer / The National Map",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "source_type": "public_catalog_api",
+      "portal_url": "https://earthexplorer.usgs.gov/",
+      "api_endpoint": "https://www.sciencebase.gov/catalog/items",
+      "access_method": "public_catalog_auth_download",
+      "access_status": "auth_required",
+      "requires_auth": true,
+      "requires_captcha": false,
+      "licence": "Public Domain (U.S. Government Works)",
+      "usage_restrictions": "ScienceBase public catalog search is open; EarthExplorer M2M API and bulk SRTM/Landsat downloads require an approved USGS EROS account and token.",
+      "supported_categories": [
+        "dem_dtm",
+        "land_cover_roughness",
+        "flood_observations"
+      ],
+      "blocker_reason": "Direct EarthExplorer M2M/EROS asset downloads require USGS authentication and application token approval.",
+      "notes": ""
+    },
+    {
+      "source_id": "nasa_earthdata",
+      "name": "NASA Earthdata (CMR)",
+      "publisher": "NASA Earth Science Data Systems",
+      "source_type": "public_cmr_api",
+      "portal_url": "https://earthdata.nasa.gov/",
+      "api_endpoint": "https://cmr.earthdata.nasa.gov/search/granules.json",
+      "access_method": "public_cmr_discovery_auth_download",
+      "access_status": "public_open",
+      "requires_auth": true,
+      "requires_captcha": false,
+      "licence": "Open Data (NASA Earthdata Open Science Policy)",
+      "usage_restrictions": "CMR metadata discovery is completely public. Actual NASADEM/SRTM granule downloads require NASA Earthdata Login (urs.earthdata.nasa.gov).",
+      "supported_categories": [
+        "dem_dtm",
+        "rainfall_catchment",
+        "flood_observations"
+      ],
+      "blocker_reason": null,
+      "notes": "Discovers NASADEM_HGT and SRTMGL1 granules intersecting the Mettur AOI."
+    },
+    {
+      "source_id": "scientific_literature",
+      "name": "Peer-Reviewed Journals & Institutional Repositories",
+      "publisher": "OpenAlex / Crossref / Open-Access Publishers",
+      "source_type": "bibliographic_api",
+      "portal_url": "https://openalex.org/",
+      "api_endpoint": "https://api.openalex.org/works",
+      "access_method": "public_rest_api",
+      "access_status": "public_open",
+      "requires_auth": false,
+      "requires_captcha": false,
+      "licence": "CC0 (metadata); publisher licence applies to full texts",
+      "usage_restrictions": "Bibliographic metadata and abstracts are freely accessible via OpenAlex and Crossref. Full-text PDFs are downloaded only when explicitly open-access with a permitted licence.",
+      "supported_categories": [
+        "scientific_publication",
+        "dam_engineering_breach",
+        "river_bathymetry",
+        "land_cover_roughness",
+        "flood_observations"
+      ],
+      "blocker_reason": null,
+      "notes": "Secondary literature evidence is always flagged published_secondary and checked for river-basin locality."
+    },
+    {
+      "source_id": "mettur_eac",
+      "name": "Mettur (Stanley Reservoir) Elevation-Area-Capacity Sources",
+      "publisher": "CWC / India-WRIS / Tamil Nadu WRD",
+      "source_type": "government_agency_aggregate",
+      "portal_url": "https://cwc.gov.in/",
+      "api_endpoint": null,
+      "access_method": "public_probe_and_manual_request",
+      "access_status": "manual_approval",
+      "requires_auth": true,
+      "requires_captcha": true,
+      "licence": "unverified (verify licence per official report)",
+      "usage_restrictions": "Probes official CWC, India-WRIS, and Tamil Nadu WRD URLs for structured Mettur/Stanley Reservoir E-A-C tables. Refuses to construct curves from single snapshots or FRL/capacity pairs alone.",
+      "supported_categories": [
+        "reservoir_elevation_storage"
+      ],
+      "blocker_reason": "No public machine-readable API currently exposes Mettur Dam's complete elevation-area-capacity curve; sedimentation reports require manual access.",
+      "notes": "Handled by ElevationCapacityConnector."
+    },
+    {
+      "source_id": "cauvery_bathymetry",
+      "name": "Cauvery Downstream Bathymetry Surveys",
+      "publisher": "Tamil Nadu WRD / CWC / India-WRIS",
+      "source_type": "government_survey_aggregate",
+      "portal_url": "https://www.wrd.tn.gov.in/",
+      "api_endpoint": null,
+      "access_method": "public_probe_and_manual_request",
+      "access_status": "manual_approval",
+      "requires_auth": true,
+      "requires_captcha": true,
+      "licence": "unverified (verify licence per official survey report)",
+      "usage_restrictions": "Submerged riverbed bathymetry only. Spaceborne DEMs (CartoDEM/SRTM) must NOT be substituted as bathymetry.",
+      "supported_categories": [
+        "river_bathymetry"
+      ],
+      "blocker_reason": "No public machine-readable API exposes surveyed submerged riverbed bathymetry for the Cauvery River downstream of Mettur Dam.",
+      "notes": "Handled by CauveryBathymetryConnector."
+    },
+    {
+      "source_id": "cauvery_cross_sections",
+      "name": "Cauvery Downstream Cross-Section Surveys",
+      "publisher": "Tamil Nadu WRD / CWC",
+      "source_type": "government_survey_aggregate",
+      "portal_url": "https://www.wrd.tn.gov.in/",
+      "api_endpoint": null,
+      "access_method": "public_probe_and_manual_request",
+      "access_status": "manual_approval",
+      "requires_auth": true,
+      "requires_captcha": false,
+      "licence": "unverified (verify licence per official survey report)",
+      "usage_restrictions": "Surveyed channel profiles only. Synthetic or interpolated profiles must NEVER be labelled surveyed.",
+      "supported_categories": [
+        "river_cross_sections"
+      ],
+      "blocker_reason": "Surveyed downstream Cauvery cross-section profiles require official department release or authenticated portal access.",
+      "notes": "Handled by CauveryCrossSectionConnector."
+    }
+  ]
+}

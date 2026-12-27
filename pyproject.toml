@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "damsafe"
+version = "0.1.0"
+description = "Dam Break Inundation Modelling Using Hydrodynamic Modelling (SIH26161)"
+readme = "README.md"
+requires-python = ">=3.11"
+
+authors = [{name = "DamSafe Project"}]
+
+[project.optional-dependencies]
+gis = [
+    "rasterio>=1.3",
+    "geopandas>=0.14",
+    "pyproj>=3.6",
+    "shapely>=2.0",
+    "gdal>=3.8",
+]
+numerical = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
+plotting = [
+    "matplotlib>=3.8",
+]
+testing = [
+    "pytest>=8.0",
+    "pytest-cov>=4.1",
+]
+linting = [
+    "ruff>=0.8",
+    "black>=24.0",
+    "mypy>=1.10",
+]
+dev = [
+    "damsafe[gis,numerical,plotting,testing,linting]",
+]
+
+[project.scripts]
+damsafe = "damsafe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+lint.select = ["E", "F", "I", "N", "S", "UP"]
+lint.ignore = ["E501", "S101", "S105"]
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_ignores = true
+disallow_untyped_defs = true

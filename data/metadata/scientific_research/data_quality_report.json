@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-26T12:16:15.400190+00:00",
+  "summary": {
+    "total": 10,
+    "pass": 4,
+    "warning": 6,
+    "fail": 0,
+    "empirical_measurement_count": 1
+  },
+  "entries": [
+    {
+      "record_id": "bathy_3a969e2ea85e",
+      "source_id": "cauvery_bathymetry",
+      "data_category": "river_bathymetry",
+      "provenance_class": "unverified_reference",
+      "validation_status": "WARNING",
+      "is_empirical_measurement": false,
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": false,
+      "is_locally_available": false,
+      "measurement_validation_status": "unverified_portal_only",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "empirical_measurement",
+          "status": "WARNING",
+          "message": "Portal URL reference only: does not contain actual measurements or an acquired dataset."
+        },
+        {
+          "check": "horizontal_crs",
+          "status": "WARNING",
+          "message": "Horizontal CRS is missing/unverified (never assumed)."
+        },
+        {
+          "check": "vertical_datum",
+          "status": "WARNING",
+          "message": "Vertical datum is missing/unverified. Cannot verify compatibility across DEM, bathymetry, and reservoir level datasets."
+        },
+        {
+          "check": "bathymetry_provenance",
+          "status": "WARNING",
+          "message": "Bathymetry record has provenance 'unverified_reference'; surveyed or explicitly documented interpolated bathymetry is required."
+        },
+        {
+          "check": "access_control",
+          "status": "WARNING",
+          "message": "Access blocker: https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>; https://cwc.gov.in/: no structured submerged bathymetry dataset exposed; https://indiawris.gov.in/wris/: <urlopen error timed out>"
+        }
+      ],
+      "warnings": [
+        "Portal URL reference only: does not contain actual measurements or an acquired dataset.",
+        "Horizontal CRS is missing/unverified (never assumed).",
+        "Vertical datum is missing/unverified. Cannot verify compatibility across DEM, bathymetry, and reservoir level datasets.",
+        "Bathymetry record has provenance 'unverified_reference'; surveyed or explicitly documented interpolated bathymetry is required."
+      ],
+      "issues": []
+    },
+    {
+      "record_id": "xs_858cb1a9427c",
+      "source_id": "cauvery_cross_sections",
+      "data_category": "river_cross_sections",
+      "provenance_class": "unverified_reference",
+      "validation_status": "WARNING",
+      "is_empirical_measurement": false,
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": false,
+      "is_locally_available": false,
+      "measurement_validation_status": "unverified_portal_only",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "empirical_measurement",
+          "status": "WARNING",
+          "message": "Portal URL reference only: does not contain actual measurements or an acquired dataset."
+        },
+        {
+          "check": "horizontal_crs",
+          "status": "WARNING",
+          "message": "Horizontal CRS is missing/unverified (never assumed)."
+        },
+        {
+          "check": "vertical_datum",
+          "status": "WARNING",
+          "message": "Vertical datum is missing/unverified. Cannot verify compatibility across DEM, bathymetry, and reservoir level datasets."
+        },
+        {
+          "check": "access_control",
+          "status": "WARNING",
+          "message": "Access blocker: https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>; https://cwc.gov.in/: no structured cross-section survey dataset exposed"
+        }
+      ],
+      "warnings": [
+        "Portal URL reference only: does not contain actual measurements or an acquired dataset.",
+        "Horizontal CRS is missing/unverified (never assumed).",
+        "Vertical datum is missing/unverified. Cannot verify compatibility across DEM, bathymetry, and reservoir level datasets."
+      ],
+      "issues": []
+    },
+    {
+      "record_id": "mettur_eac_49ef8183c7ab",
+      "source_id": "mettur_eac",
+      "data_category": "reservoir_elevation_storage",
+      "provenance_class": "estimated",
+      "validation_status": "WARNING",
+      "is_empirical_measurement": false,
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": false,
+      "is_locally_available": false,
+      "measurement_validation_status": "unverified_portal_only",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "empirical_measurement",
+          "status": "WARNING",
+          "message": "Portal URL reference only: does not contain actual measurements or an acquired dataset."
+        },
+        {
+          "check": "access_control",
+          "status": "WARNING",
+          "message": "Access blocker: https://cwc.gov.in/: No static HTML tables found.; https://indiawris.gov.in/wris/: <urlopen error timed out>; https://www.wrd.tn.gov.in/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>"
+        }
+      ],
+      "warnings": [
+        "Portal URL reference only: does not contain actual measurements or an acquired dataset."
+      ],
+      "issues": []
+    },
+    {
+      "record_id": "bhuvan_local_683e2a1467cd",
+      "source_id": "nrsc_bhuvan",
+      "data_category": "dem_dtm",
+      "provenance_class": "remotely_sensed",
+      "validation_status": "WARNING",
+      "is_empirical_measurement": false,
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "not_applicable",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "provenance_class",
+          "status": "PASS",
+          "message": "Provenance explicitly recorded as 'remotely_sensed'."
+        },
+        {
+          "check": "dsm_bathymetry_warning",
+          "status": "WARNING",
+          "message": "Remotely sensed land-surface DEM/DSM does NOT capture submerged riverbed bathymetry under standing water."
+        },
+        {
+          "check": "vertical_datum",
+          "status": "WARNING",
+          "message": "Vertical datum is missing/unverified. Cannot verify compatibility across DEM, bathymetry, and reservoir level datasets."
+        }
+      ],
+      "warnings": [
+        "Remotely sensed land-surface DEM/DSM does NOT capture submerged riverbed bathymetry under standing water.",
+        "Vertical datum is missing/unverified. Cannot verify compatibility across DEM, bathymetry, and reservoir level datasets."
+      ],
+      "issues": []
+    },
+    {
+      "record_id": "bhuvan_local_9dc8a447d676",
+      "source_id": "nrsc_bhuvan",
+      "data_category": "dem_dtm",
+      "provenance_class": "remotely_sensed",
+      "validation_status": "WARNING",
+      "is_empirical_measurement": false,
+      "source_supports_category": true,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "not_applicable",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "provenance_class",
+          "status": "PASS",
+          "message": "Provenance explicitly recorded as 'remotely_sensed'."
+        },
+        {
+          "check": "dsm_bathymetry_warning",
+          "status": "WARNING",
+          "message": "Remotely sensed land-surface DEM/DSM does NOT capture submerged riverbed bathymetry under standing water."
+        },
+        {
+          "check": "vertical_datum",
+          "status": "WARNING",
+          "message": "Vertical datum is missing/unverified. Cannot verify compatibility across DEM, bathymetry, and reservoir level datasets."
+        }
+      ],
+      "warnings": [
+        "Remotely sensed land-surface DEM/DSM does NOT capture submerged riverbed bathymetry under standing water.",
+        "Vertical datum is missing/unverified. Cannot verify compatibility across DEM, bathymetry, and reservoir level datasets."
+      ],
+      "issues": []
+    },
+    {
+      "record_id": "lit_oa_013fb05c46f0",
+      "source_id": "scientific_literature",
+      "data_category": "scientific_publication",
+      "provenance_class": "published_secondary",
+      "validation_status": "PASS",
+      "is_empirical_measurement": false,
+      "source_supports_category": false,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "unverified_secondary",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "provenance_class",
+          "status": "PASS",
+          "message": "Provenance explicitly recorded as 'published_secondary'."
+        }
+      ],
+      "warnings": [],
+      "issues": []
+    },
+    {
+      "record_id": "lit_oa_15c9352f0125",
+      "source_id": "scientific_literature",
+      "data_category": "scientific_publication",
+      "provenance_class": "published_secondary",
+      "validation_status": "PASS",
+      "is_empirical_measurement": false,
+      "source_supports_category": false,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "unverified_secondary",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "provenance_class",
+          "status": "PASS",
+          "message": "Provenance explicitly recorded as 'published_secondary'."
+        }
+      ],
+      "warnings": [],
+      "issues": []
+    },
+    {
+      "record_id": "lit_oa_7e1ffcb80e6b",
+      "source_id": "scientific_literature",
+      "data_category": "scientific_publication",
+      "provenance_class": "published_secondary",
+      "validation_status": "PASS",
+      "is_empirical_measurement": false,
+      "source_supports_category": false,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "unverified_secondary",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "provenance_class",
+          "status": "PASS",
+          "message": "Provenance explicitly recorded as 'published_secondary'."
+        }
+      ],
+      "warnings": [],
+      "issues": []
+    },
+    {
+      "record_id": "lit_oa_a7b57a01cf70",
+      "source_id": "scientific_literature",
+      "data_category": "scientific_publication",
+      "provenance_class": "published_secondary",
+      "validation_status": "PASS",
+      "is_empirical_measurement": false,
+      "source_supports_category": false,
+      "contains_actual_measurements": false,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "unverified_secondary",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "provenance_class",
+          "status": "PASS",
+          "message": "Provenance explicitly recorded as 'published_secondary'."
+        }
+      ],
+      "warnings": [],
+      "issues": []
+    },
+    {
+      "record_id": "mettur_res_2f1c2b9423fc",
+      "source_id": "tn_agrisnet",
+      "data_category": "historical_reservoir_levels",
+      "provenance_class": "directly_observed",
+      "validation_status": "WARNING",
+      "is_empirical_measurement": true,
+      "source_supports_category": true,
+      "contains_actual_measurements": true,
+      "is_downloaded": true,
+      "is_locally_available": true,
+      "measurement_validation_status": "parsed_undated_snapshot",
+      "relevance_category": null,
+      "hydraulic_relevance_score": null,
+      "checks": [
+        {
+          "check": "temporal_validity",
+          "status": "WARNING",
+          "message": "Undated reservoir snapshot: observation_date is missing (date_status='retrieval_date_only'). Measurement authenticity is preserved, but this record MUST NOT be counted as a dated historical observation or time-series point."
+        },
+        {
+          "check": "provenance_class",
+          "status": "PASS",
+          "message": "Provenance explicitly recorded as 'directly_observed'."
+        }
+      ],
+      "warnings": [
+        "Undated reservoir snapshot: observation_date is missing (date_status='retrieval_date_only'). Measurement authenticity is preserved, but this record MUST NOT be counted as a dated historical observation or time-series point."
+      ],
+      "issues": []
+    }
+  ]
+}
